@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- The .NET side helper ships System.Text.Json 10.0.16, which fixes two high-severity advisories in
+  10.0.3 (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89).
+
+### Changed
+
+- The .NET side helper is built on Microsoft.Diagnostics.Tracing.TraceEvent 4.0.2.
+
 ## [0.3.1] - 2026-11-21
 
 ### Changed

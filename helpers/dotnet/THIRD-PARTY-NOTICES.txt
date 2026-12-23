@@ -16,7 +16,7 @@ Microsoft.Diagnostics.Runtime 4.2.751201
   Copyright (c) Microsoft Corporation. All rights reserved.
   Source: https://github.com/microsoft/clrmd
 
-Microsoft.Diagnostics.Tracing.TraceEvent 4.0.0
+Microsoft.Diagnostics.Tracing.TraceEvent 4.0.2
   Files: Microsoft.Diagnostics.Tracing.TraceEvent.dll, Microsoft.Diagnostics.FastSerialization.dll, Dia2Lib.dll, TraceReloggerLib.dll
   License: MIT
   Copyright (c) Microsoft Corporation. All rights reserved.
@@ -130,7 +130,7 @@ System.Diagnostics.DiagnosticSource 10.0.3
   Copyright (c) Microsoft Corporation. All rights reserved.
   Source: https://github.com/dotnet/dotnet (built from https://github.com/dotnet/runtime)
 
-System.IO.Pipelines 10.0.3
+System.IO.Pipelines 10.0.16
   Files: System.IO.Pipelines.dll
   License: MIT
   Copyright (c) Microsoft Corporation. All rights reserved.
@@ -154,13 +154,13 @@ System.Security.Cryptography.ProtectedData 4.5.0
   Copyright (c) Microsoft Corporation. All rights reserved.
   Source: https://github.com/dotnet/corefx (licence: its LICENSE.TXT, MIT)
 
-System.Text.Encodings.Web 10.0.3
+System.Text.Encodings.Web 10.0.16
   Files: System.Text.Encodings.Web.dll (also runtimes/browser/lib/net8.0/)
   License: MIT
   Copyright (c) Microsoft Corporation. All rights reserved.
   Source: https://github.com/dotnet/dotnet (built from https://github.com/dotnet/runtime)
 
-System.Text.Json 10.0.3
+System.Text.Json 10.0.16
   Files: System.Text.Json.dll
   License: MIT
   Copyright (c) Microsoft Corporation. All rights reserved.
