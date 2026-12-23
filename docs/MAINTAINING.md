@@ -37,6 +37,9 @@ Everything else is a manual bump.
   renames or retires one (e.g. `-latest` moving to a new default).
 - `NODE_VERSION`: `ci.yml`, `release.yml` and `publish-extension.yml` `env` — bump all three
   together.
+- pnpm: `packageManager` in `extensions/vscode/package.json`, version and sha512 of the npm
+  tarball together (corepack checks it). Biome: Dependabot bumps the package but not the
+  `$schema` version in `extensions/vscode/biome.json` — set it to match.
 - `actions/upload-artifact` and `actions/download-artifact`: pinned by SHA in `ci.yml` and
   `release.yml`; Dependabot bumps these (`github-actions` ecosystem).
 - The .NET helper (ADR 0016): the SDK floor in `helpers/dotnet/global.json` (10.0.x, feature

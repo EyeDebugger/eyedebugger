@@ -66,10 +66,7 @@ function row(id: string, label: string, more: Partial<Row> = {}): Row {
 // --- Memory ---
 
 export type GcrootState =
-  | { state: 'running' }
-  | { state: 'busy' }
-  | { state: 'failed'; error: string }
-  | { state: 'done'; result: Gcroot };
+  { state: 'running' } | { state: 'busy' } | { state: 'failed'; error: string } | { state: 'done'; result: Gcroot };
 
 export interface HeapEntry {
   key: number;
