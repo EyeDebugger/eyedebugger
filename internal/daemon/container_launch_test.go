@@ -346,7 +346,14 @@ func TestStartMembersBoundsConcurrency(t *testing.T) {
 				func(i int) (string, string) { return "s" + strconv.Itoa(i), "c" + strconv.Itoa(i) },
 				func(i int) api.ContainerMemberResult {
 					n := inside.Add(1)
-					mostIn.Store(max(mostIn.Load(), n))
+
+					for {
+						// Another member may raise mostIn between the two calls.
+						if most := mostIn.Load(); n <= most || mostIn.CompareAndSwap(most, n) {
+							break
+						}
+					}
+
 					<-release
 					inside.Add(-1)
 
