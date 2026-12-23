@@ -25,9 +25,9 @@ env:
   # Toolchain and tool pins. Keep GOLANGCI_LINT_VERSION and GOVULNCHECK_VERSION
   # in sync with Taskfile.yml. go.mod's `go` line is the minimum supported Go.
   GO_VERSION: "1.27.x"
-  GOLANGCI_LINT_VERSION: v2.15.0
-  GOVULNCHECK_VERSION: v1.8.0
-  GORELEASER_VERSION: v2.18.2
+  GOLANGCI_LINT_VERSION: v2.16.0
+  GOVULNCHECK_VERSION: v1.11.0
+  GORELEASER_VERSION: v2.20.6
   DOTNET_VERSION: "10.0.x"
   PYTHON_VERSION: "3.13"
   # The VS Code extension's toolchain (extensions/vscode): Node Active LTS;
@@ -35,7 +35,7 @@ env:
   # version package.json's packageManager pins and checks its hash.
   NODE_VERSION: "24.x"
   ACTIONLINT_VERSION: v1.7.12
-  ZIZMOR_VERSION: "1.30.1"
+  ZIZMOR_VERSION: "1.33.1"
 
 jobs:
   lint:

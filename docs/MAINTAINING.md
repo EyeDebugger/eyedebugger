@@ -23,8 +23,8 @@ Everything else is a manual bump.
   needs a matching entry in `THIRD-PARTY-NOTICES.txt` at the repo root — no CI check enforces this
   one, unlike the .NET helper's.
 - golangci-lint and govulncheck: `ci.yml` `env` + `Taskfile.yml` `vars` + CONTRIBUTING/AGENTS
-  mentions.
-- goreleaser: `ci.yml` `env`.
+  mentions (golangci-lint also in `docs/CONVENTIONS.md`).
+- goreleaser: `ci.yml` `env` **and** `release.yml` `env` — bump both.
 - `actions/setup-dotnet` and `actions/setup-python`: pinned by SHA in `ci.yml`; bump the version
   comment alongside. `DOTNET_VERSION` and `PYTHON_VERSION`: `ci.yml` `env`.
 - `actionlint`: `ci.yml` `env` (`ACTIONLINT_VERSION`) **and** `Taskfile.yml` `vars` (its own copy,
