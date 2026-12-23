@@ -4,13 +4,13 @@
     "net8.0": {
       "xunit.v3.mtp-off": {
         "type": "Direct",
-        "requested": "[4.0.3, )",
-        "resolved": "4.0.3",
-        "contentHash": "/2DllJSdr4mnMdnY5gN5ndxGdTGwTX6brIpmZv2PEV7D2N1PwwdSW4t+3ARD/5JwYXFBl1XV+8ozwSTyq2wbEg==",
+        "requested": "[4.0.4, )",
+        "resolved": "4.0.4",
+        "contentHash": "jFKwI4998p4jfmpIQPrdV1yQBgqsyynX0lJA96yFbcTzVS5ilZKiPLc9Sho2KOBJEWhAgsgx8YdgLg5CBg2k7w==",
         "dependencies": {
-          "xunit.analyzers": "2.3.0",
-          "xunit.v3.assert": "[4.0.3]",
-          "xunit.v3.core.mtp-off": "[4.0.3]"
+          "xunit.analyzers": "2.4.0",
+          "xunit.v3.assert": "[4.0.4]",
+          "xunit.v3.core.mtp-off": "[4.0.4]"
         }
       },
       "Azure.Core": {
@@ -172,8 +172,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "10.0.3",
-        "contentHash": "WMxiA2jGdHnRBmoVK55YUq5VPaxW0Sg2frPtXV+urUMvpqHIga6lleV/YuryHIuGsAKVjQAjv6PrQ6IJpoLohQ=="
+        "resolved": "10.0.16",
+        "contentHash": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
       },
       "System.Memory.Data": {
         "type": "Transitive",
@@ -218,17 +218,8 @@
       },
       "System.Text.Encodings.Web": {
         "type": "Transitive",
-        "resolved": "10.0.3",
-        "contentHash": "l8QNBPp92bVzl9Kw8nNtm1uYRNNhUrdulZjM4a8YK/QGNa8z9utKsC0bDoPB+Vq8LOlbD3fIyGlabtz80jT7cw=="
-      },
-      "System.Text.Json": {
-        "type": "Transitive",
-        "resolved": "10.0.3",
-        "contentHash": "NTUt9DL+maqbgrIYCAmeZUbX0NoXaueySyjW/bdOlFdSUDC1l51XnsbVEuj5tuad12vdq5Sviskp9uMVGgCNLw==",
-        "dependencies": {
-          "System.IO.Pipelines": "10.0.3",
-          "System.Text.Encodings.Web": "10.0.3"
-        }
+        "resolved": "10.0.16",
+        "contentHash": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
       },
       "System.ValueTuple": {
         "type": "Transitive",
@@ -237,56 +228,56 @@
       },
       "xunit.analyzers": {
         "type": "Transitive",
-        "resolved": "2.3.0",
-        "contentHash": "FcuLqoNBgQA4MmQXOdNWsDnlw+LBysWUcWOql6MCTXXFJZPn+qjbxHA9F9KBRiPH0Y97MLr1VE6LxdH8MgKUoQ=="
+        "resolved": "2.4.0",
+        "contentHash": "fJIX+GT2UvWVSQZao3edfm39+zRfOHbXVJoU/c0OON2C3fuyO2UWXqvwd/GfDeKbsmNAkHyS34VWtQv0wnydJw=="
       },
       "xunit.v3.assert": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "RrlWQ3yXla+ud9JBWDIY9GnUS/DS44r3ObqqV7wdWt1GhS+SveCe0MBDL238VXYoV2mWnX/DhO2LdTq5FTlT7g=="
+        "resolved": "4.0.4",
+        "contentHash": "DDFUAIz/vzEEcEmsjBJ3+CrGWQu/GTmOzVSr11+onWucsA6JKY/k25yQG9dGCOzF27DV/g+yhWeI1k7YWmYhAg=="
       },
       "xunit.v3.common": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "+2qGz3rcveIxzbXeZVHU8dhMyaawt01mgm/zv1FJH2FPcvJpfTUqc1vQ3hK2V5zVt8QEDddA+B6fkf9/LWf/Pg==",
+        "resolved": "4.0.4",
+        "contentHash": "Uj5Tbb1KY7qIeGarnFx8layGNKq5iqPI6optDxtrQyzEfaZCbDPmdsb9OQbh6bfUDyjgfSrAtvWz1I90DAXocQ==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0"
         }
       },
       "xunit.v3.core.mtp-off": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "zzd3noMJ7I6DnoXMfNv/skWlJx873Cj7PrraA+JTVFtBnoy9yJwGd5f9ovP2jBQxVYfyHUdiWAlE3plvJghy8Q==",
+        "resolved": "4.0.4",
+        "contentHash": "MF/Gyzn8HgwyRj36EXxFenvJ4QgrzBdMrkWGTXyP+IMR0YuTV8rxlV73N1Q/ufSgEI3al6oY+2pMV+2SL66sLg==",
         "dependencies": {
-          "xunit.v3.extensibility.core": "[4.0.3]",
-          "xunit.v3.runner.inproc.console": "[4.0.3]"
+          "xunit.v3.extensibility.core": "[4.0.4]",
+          "xunit.v3.runner.inproc.console": "[4.0.4]"
         }
       },
       "xunit.v3.extensibility.core": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "TBYqQKyT+XBDLSHjG6PnmQpooqatflBcWvNiESVS5ptQxWXVf/FGlkUfkNyHKRCUDSCxxHIJNgwO+SRosUmZEw==",
+        "resolved": "4.0.4",
+        "contentHash": "HridVtNMjkbvFrsC6N5FVWs6q2PyxD6RtlCSFGTpgwnc8diFCRTnPCBgeeEzf1fOGhyPZMAXX68UPCuWWa+0yA==",
         "dependencies": {
-          "xunit.v3.common": "[4.0.3]"
+          "xunit.v3.common": "[4.0.4]"
         }
       },
       "xunit.v3.runner.common": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "J/kkhBgJg3wu1xI8gY2Esm3oRE47gNrGmKpT/XZDPOzZ3/F33yTK/ZH1CM6qDpAHoTT3GY/JgrVbS4T1JEKYiQ==",
+        "resolved": "4.0.4",
+        "contentHash": "LgPQuxFYlpxHBGedTSmaenCUB7SiOUSWwxMu3chlQF25iKS3v0NQM3v9WiF+GN+5uYyK1FaTxbFc99LGBGVXMQ==",
         "dependencies": {
           "Microsoft.Win32.Registry": "[5.0.0]",
           "System.Security.AccessControl": "[6.0.1]",
-          "xunit.v3.common": "[4.0.3]"
+          "xunit.v3.common": "[4.0.4]"
         }
       },
       "xunit.v3.runner.inproc.console": {
         "type": "Transitive",
-        "resolved": "4.0.3",
-        "contentHash": "lDvNs5exa8rBdWXX/wdapPTp81SNCvUarXC5iXzr1qvO168+Sx/Ytrk9VSLbSD3Y9KNK8PcOjMl1q7JfCoo3LQ==",
+        "resolved": "4.0.4",
+        "contentHash": "BIP1NpHwCJ9uM3m2Mddk1FBiiw5Pg24Aqjjk31b5Cvk9PXpl+JVCtLXmfAkQDvuxswNagwis1vG4uA1YX0qo6Q==",
         "dependencies": {
-          "xunit.v3.extensibility.core": "[4.0.3]",
-          "xunit.v3.runner.common": "[4.0.3]"
+          "xunit.v3.extensibility.core": "[4.0.4]",
+          "xunit.v3.runner.common": "[4.0.4]"
         }
       },
       "eyedbg-dotnet-helper": {
@@ -294,7 +285,8 @@
         "dependencies": {
           "Microsoft.Diagnostics.NETCore.Client": "[0.2.750501, )",
           "Microsoft.Diagnostics.Runtime": "[4.2.751201, )",
-          "Microsoft.Diagnostics.Tracing.TraceEvent": "[4.0.0, )"
+          "Microsoft.Diagnostics.Tracing.TraceEvent": "[4.0.2, )",
+          "System.Text.Json": "[10.0.16, )"
         }
       },
       "Microsoft.Diagnostics.NETCore.Client": {
@@ -321,9 +313,9 @@
       },
       "Microsoft.Diagnostics.Tracing.TraceEvent": {
         "type": "CentralTransitive",
-        "requested": "[4.0.0, )",
-        "resolved": "4.0.0",
-        "contentHash": "uqiUXrXzIuVqm7h3G9Sr+HuwY8LNKqRDt/yHMOAOFGvzySX7ZVTgFiO0LUKFO+c92qYCn0Gml838quCOfai7RA==",
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "HW3sc0BS/snPlvvdtXWu7YloANo1dXbTb0vOqDXKvmCl7Xg1fGwEtKIjSKfE56PG+GvMD1Mvy2v+DjTMauKwwQ==",
         "dependencies": {
           "Microsoft.Diagnostics.NETCore.Client": "0.2.661903",
           "Microsoft.Win32.Registry": "5.0.0",
@@ -332,6 +324,16 @@
           "System.Reflection.TypeExtensions": "4.7.0",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2",
           "System.Text.Json": "10.0.3"
+        }
+      },
+      "System.Text.Json": {
+        "type": "CentralTransitive",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "dependencies": {
+          "System.IO.Pipelines": "10.0.16",
+          "System.Text.Encodings.Web": "10.0.16"
         }
       }
     }

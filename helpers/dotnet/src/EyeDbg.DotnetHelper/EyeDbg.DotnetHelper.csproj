@@ -24,6 +24,9 @@
         <!-- build/buildTransitive would copy Windows-only native ETW/DIA libraries (~10 MB)
              that EventPipe parsing doesn't use. -->
         <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" ExcludeAssets="build;buildTransitive" />
+        <!-- Used directly, and referenced to lift the version its dependencies ask for, which has
+             known advisories. -->
+        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 
     <ItemGroup>

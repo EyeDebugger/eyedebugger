@@ -12,7 +12,7 @@
 - Task v3: `winget install Task.Task`, `scoop install task`, `choco install go-task`, or
   `go install github.com/go-task/task/v3/cmd/task@latest`; other platforms at
   https://taskfile.dev/installation/.
-- **golangci-lint v2.15.0**, installed as a binary
+- **golangci-lint v2.16.0**, installed as a binary
   (https://golangci-lint.run/docs/welcome/install/local/). Older versions report different issues.
 - Optional: goreleaser v2 for `task snapshot` (which also packages the extension: Node and pnpm,
   and the .NET helper: the .NET 10 SDK).
@@ -61,7 +61,7 @@
 | `task lint` | `golangci-lint run` |
 | `task lint:workflows` | `go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12` |
 | `task fmt` | `golangci-lint fmt` |
-| `task vuln` | `go run golang.org/x/vuln/cmd/govulncheck@v1.8.0 ./...` |
+| `task vuln` | `go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...` |
 | `task tidy:check` | `go mod tidy -diff` |
 | `task build:cross` | cross-compile all 6 os/arch targets, `CGO_ENABLED=0` |
 | `task ext:install` | `pnpm --dir extensions/vscode install --frozen-lockfile` |

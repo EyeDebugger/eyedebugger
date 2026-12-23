@@ -519,10 +519,10 @@ func requireCalls(t *testing.T, calls string, want ...[]string) {
 		t.Errorf("helper calls:\n%s", strings.Join(log, "\n"))
 	}
 
-	for i := range min(len(log), len(want)) {
+	for i, call := range log[:min(len(log), len(want))] {
 		for _, w := range want[i] {
-			if !strings.Contains(log[i], w) {
-				t.Errorf("helper call %d lacks %q: %s", i, w, log[i])
+			if !strings.Contains(call, w) {
+				t.Errorf("helper call %d lacks %q: %s", i, w, call)
 			}
 		}
 	}
