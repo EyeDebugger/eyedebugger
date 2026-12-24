@@ -664,6 +664,8 @@ button.shot-frame:hover img { transform: scale(1.035); }
 @media (max-width: 900px) { .inst { grid-template-columns: 1fr; } }
 .inst h3::before { counter-increment: inst; content: counter(inst); display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 12px; border-radius: 9px; font-size: .9rem; color: #fff; background: linear-gradient(135deg, #0e7490, #6d28d9); vertical-align: 2px; }
 .inst h3 { font-size: 1.25rem; }
+.inst.plug { margin-bottom: 28px; }
+.inst.plug h3::before { content: none; counter-increment: none; }
 .inst .code + .code { margin-top: 12px; }
 
 /* FAQ */
@@ -1292,6 +1294,10 @@ eyedbg adapters doctor    # checks each one it knows</code></pre></div>
       <h2>Get it running, <span class="grad">your way.</span></h2>
       <p class="lede">Give your agent the prompt below and it handles all of this, or do each step yourself. Either way, it's once per machine.</p>
     </div>
+    <div class="card inst plug" data-reveal>
+      <div><h3>Add the Claude Code plugin</h3><p>It's in Anthropic's plugin directory: run this in Claude Code, or open <code>/plugins</code> and search for eyedbg. It teaches Claude when and how to debug, and needs <code>eyedbg</code> on your PATH, which the prompt below installs.</p></div>
+      <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">In Claude Code</span></div><pre><code>/plugin install eyedbg@anthropic-plugin-directory</code></pre></div>
+    </div>
     <div class="card glow" data-reveal style="margin-bottom:28px">
       <h3>Let your agent install it</h3>
       <p>Copy this into your agent's chat. It works out your OS and downloads the right release, and checks it against <code>checksums.txt</code>. It asks what you want before it changes anything.</p>
@@ -1374,10 +1380,9 @@ debugger. When you're done, tell me what you installed, where, and anything I st
 eyedbg adapters doctor</code></pre></div>
       </div>
       <div class="card inst" data-reveal>
-        <div><h3>Teach your agent</h3><p>In Claude Code, add the <a class="text-link" href="https://github.com/EyeDebugger/claude-plugin">eyedbg plugin</a>, or install the skill from your shell; one of the two is enough. The plugin still needs <code>eyedbg</code> on your PATH. For another agent, use <code>--dir</code> with its skills folder, or point it at <code>eyedbg help --all</code>.</p></div>
+        <div><h3>Teach your agent</h3><p>In Claude Code, add the eyedbg plugin, or install the skill from your shell; one of the two is enough. If Claude Code can't find the plugin, update Claude Code or add it <a class="text-link" href="https://github.com/EyeDebugger/claude-plugin">from GitHub</a>. For another agent, use <code>--dir</code> with its skills folder, or point it at <code>eyedbg help --all</code>.</p></div>
         <div>
-          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">In Claude Code</span></div><pre><code>/plugin marketplace add EyeDebugger/claude-plugin</code></pre></div>
-          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">Then</span></div><pre><code>/plugin install eyedbg@eyedebugger</code></pre></div>
+          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">In Claude Code</span></div><pre><code>/plugin install eyedbg@anthropic-plugin-directory</code></pre></div>
           <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">Or from your shell</span></div><pre><code>eyedbg skill install</code></pre></div>
         </div>
       </div>

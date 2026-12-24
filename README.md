@@ -212,8 +212,15 @@ eyedbg adapters install netcoredbg   # or: python, delve (c, cpp and rust use ll
 eyedbg adapters doctor
 ```
 
-Claude Code users can also add the skill as a plugin. It still needs the `eyedbg` binary above: the
-plugin has the agent run `eyedbg skill print`, so the guide always matches your installed version.
+Claude Code users can also add the skill as a plugin, from Anthropic's plugin directory. It
+still needs the `eyedbg` binary above: the plugin has the agent run `eyedbg skill print`, so the
+guide always matches your installed version.
+
+```sh
+/plugin install eyedbg@anthropic-plugin-directory
+```
+
+If Claude Code can't find it there, add it from GitHub instead, one command at a time:
 
 ```sh
 /plugin marketplace add EyeDebugger/claude-plugin

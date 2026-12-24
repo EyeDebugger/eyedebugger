@@ -99,9 +99,17 @@ Or start your own session with F5 and let the agent join you. Full guide:
 or run `eyedbg help vscode` (0.2.0 and later).
 
 **Claude Code plugin.** Instead of `eyedbg skill install`, Claude Code users can add the skill as a
-plugin from [EyeDebugger/claude-plugin](https://github.com/EyeDebugger/claude-plugin). It needs the
-`eyedbg` binary on PATH: the plugin has the agent run `eyedbg skill print`, so the guide always
-matches the installed version. In Claude Code:
+plugin from Anthropic's plugin directory. It needs the `eyedbg` binary on PATH:
+the plugin has the agent run `eyedbg skill print`, so the guide always matches the installed
+version. In Claude Code:
+
+```
+/plugin install eyedbg@anthropic-plugin-directory
+```
+
+If Claude Code can't find it there, add it from
+[EyeDebugger/claude-plugin](https://github.com/EyeDebugger/claude-plugin) instead, one command at a
+time:
 
 ```
 /plugin marketplace add EyeDebugger/claude-plugin
