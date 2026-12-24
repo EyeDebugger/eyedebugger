@@ -1374,8 +1374,12 @@ debugger. When you're done, tell me what you installed, where, and anything I st
 eyedbg adapters doctor</code></pre></div>
       </div>
       <div class="card inst" data-reveal>
-        <div><h3>Teach your agent</h3><p>Installs the skill for Claude Code. For another agent, use <code>--dir</code> with its skills folder, or point it at <code>eyedbg help --all</code>.</p></div>
-        <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">Shell</span></div><pre><code>eyedbg skill install</code></pre></div>
+        <div><h3>Teach your agent</h3><p>In Claude Code, add the <a class="text-link" href="https://github.com/EyeDebugger/claude-plugin">eyedbg plugin</a>, or install the skill from your shell; one of the two is enough. The plugin still needs <code>eyedbg</code> on your PATH. For another agent, use <code>--dir</code> with its skills folder, or point it at <code>eyedbg help --all</code>.</p></div>
+        <div>
+          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">In Claude Code</span></div><pre><code>/plugin marketplace add EyeDebugger/claude-plugin</code></pre></div>
+          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">Then</span></div><pre><code>/plugin install eyedbg@eyedebugger</code></pre></div>
+          <div class="code" data-lang="sh"><div class="code-bar"><span class="lang">Or from your shell</span></div><pre><code>eyedbg skill install</code></pre></div>
+        </div>
       </div>
       <div class="card inst" data-reveal>
         <div><h3>Join from VS Code</h3><p>Install the EyeDebugger extension from the VSIX attached to releases from 0.2.0 on. It finds <code>eyedbg</code> on your PATH, or set <code>eyedbg.path</code>.</p></div>
@@ -1666,7 +1670,7 @@ eyedbg help --all --json    # the same, as data</code></pre></div>
       <article class="card glow" data-reveal>
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></div>
         <h3>A skill in one command</h3>
-        <p><code>eyedbg skill install</code> writes SKILL.md (when to reach for the debugger, the standard loop, budgets, sharing etiquette and "always stop") into Claude Code's skills folder. <code>--dir</code> targets another agent's.</p>
+        <p><code>eyedbg skill install</code> writes SKILL.md (when to reach for the debugger, the standard loop, budgets, sharing etiquette and "always stop") into Claude Code's skills folder. <code>--dir</code> targets another agent's. Claude Code users can add the <a class="text-link" href="https://github.com/EyeDebugger/claude-plugin">plugin</a> instead: it loads the guide from the <code>eyedbg</code> you have installed, so the two always match.</p>
         <div class="code" data-lang="term"><div class="code-bar"><span class="lang">Terminal</span></div><pre><code>$ eyedbg skill install
 installed /home/alex/.claude/skills/eyedbg/SKILL.md
 restart your agent (or start a new session) to load it</code></pre></div>
@@ -1728,7 +1732,7 @@ hint: ask human:alex to run 'eyedbg lease grant agent'; 'eyedbg events --wait --
     </div>
     <div class="faq" data-stagger>
       <details data-reveal><summary>Is eyedbg an MCP server?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>No. The CLI is the interface: any agent that can run a shell command can use it, and <code>eyedbg help --all</code> teaches it the whole tool in one read. There's nothing to register and nothing to keep running, the daemon starts by itself.</p></div></div></details>
-      <details data-reveal><summary>Which agents does it work with?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>Any agent with a shell: Claude Code, Codex and others. <code>eyedbg skill install</code> installs SKILL.md for Claude Code; for other agents, install it with <code>--dir</code>, print it with <code>eyedbg skill print</code>, or let the agent read <code>eyedbg help --all</code>.</p></div></div></details>
+      <details data-reveal><summary>Which agents does it work with?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>Any agent with a shell: Claude Code, Codex and others. For Claude Code, add the <a class="text-link" href="https://github.com/EyeDebugger/claude-plugin">eyedbg plugin</a> or run <code>eyedbg skill install</code>; for other agents, install the skill with <code>--dir</code>, print it with <code>eyedbg skill print</code>, or let the agent read <code>eyedbg help --all</code>.</p></div></div></details>
       <details data-reveal><summary>Can an agent and I really drive the same session?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>Yes. The daemon owns the session; the agent's CLI and your editor are both clients of it. One control lease decides who may run, step or pause; everyone else can read state, set their own breakpoints and ask for control. Breakpoints on the same line are merged and keep their owners.</p></div></div></details>
       <details data-reveal><summary>Will the agent take control away from me?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>Under the default <code>free</code> policy, whoever acts takes control. Switch to <code>human-priority</code> (VS Code offers it when you take over) and agents have to ask: a human can always take control from an agent, never the other way round. The agent skill tells agents never to force the lease over a human.</p></div></div></details>
       <details data-reveal><summary>Why netcoredbg and SharpDbg for .NET?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><div><p>netcoredbg (from Samsung, MIT) is the default. SharpDbg is opt-in: it adds lambdas and LINQ in eval and covers Intel Macs, where netcoredbg has no build. SharpDbg itself is MIT, but it bundles a Microsoft library under the Microsoft Software License Terms, which aren't open source. Read <code>eyedbg help adapters install</code> and only install it if you're fine with those terms.</p></div></div></details>

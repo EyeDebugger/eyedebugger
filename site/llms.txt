@@ -98,6 +98,16 @@ Or start your own session with F5 and let the agent join you. Full guide:
 [extensions/vscode/README.md](https://github.com/EyeDebugger/eyedebugger/blob/main/extensions/vscode/README.md),
 or run `eyedbg help vscode` (0.2.0 and later).
 
+**Claude Code plugin.** Instead of `eyedbg skill install`, Claude Code users can add the skill as a
+plugin from [EyeDebugger/claude-plugin](https://github.com/EyeDebugger/claude-plugin). It needs the
+`eyedbg` binary on PATH: the plugin has the agent run `eyedbg skill print`, so the guide always
+matches the installed version. In Claude Code:
+
+```
+/plugin marketplace add EyeDebugger/claude-plugin
+/plugin install eyedbg@eyedebugger
+```
+
 **Key commands.**
 
 ```sh
